@@ -1,0 +1,20 @@
+{
+  "sheet": "sheet.png",
+  "frame": [24, 29],
+  "animations": {
+    "bound": {"frames": [0, 1, 2, 3, 4, 5, 6, 7, 8], "fps": 14},
+    "faceCrowd": {"frames": [9, 10, 11, 12, 13, 14], "fps": 8},
+    "rant": {"frames": [15, 16, 15, 17, 18, 17, 15], "fps": 9}
+  },
+  "start": {"x": "left", "y": "bottom"},
+  "script": [
+    {"anim": "bound", "x": -9, "speed": 24, "arc": 3},
+    {"anim": "bound", "x": 6, "speed": 24, "arc": 3},
+    {"anim": "bound", "x": 21, "speed": 24, "arc": 3},
+    {"anim": "faceCrowd", "times": 1},
+    {"anim": "rant", "times": 2},
+    {"anim": "bound", "x": 36, "speed": 24, "arc": 3},
+    {"anim": "bound", "x": 51, "speed": 24, "arc": 3},
+    {"anim": "bound", "x": "right", "speed": 24, "arc": 3}
+  ]
+}

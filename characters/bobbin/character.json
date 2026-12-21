@@ -1,0 +1,11 @@
+{
+  "sheet": "sheet.png",
+  "frame": [16, 24],
+  "animations": {
+    "walk": {"frames": [0, 1, 2, 3, 4, 5, 6, 7], "fps": 8}
+  },
+  "start": {"x": "left", "y": "bottom"},
+  "script": [
+    {"anim": "walk", "x": "right", "speed": 14}
+  ]
+}

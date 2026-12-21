@@ -1,0 +1,17 @@
+{
+  "sheet": "sheet.png",
+  "frame": [64, 22],
+  "animations": {
+    "walk": {"frames": [0, 1, 2, 3, 4, 5], "fps": 8},
+    "stand": {"frames": [6]},
+    "whip": {"frames": [7, 8, 9, 10, 11, 12, 13, 14, 12, 7], "fps": 9}
+  },
+  "start": {"x": -32, "y": "bottom"},
+  "script": [
+    {"anim": "walk", "x": 0, "speed": 18},
+    {"anim": "stand", "ms": 220},
+    {"anim": "whip", "times": 1},
+    {"anim": "stand", "ms": 220},
+    {"anim": "walk", "x": 46, "speed": 18}
+  ]
+}

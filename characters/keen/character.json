@@ -1,0 +1,20 @@
+{
+  "sheet": "sheet.png",
+  "frame": [17, 29],
+  "animations": {
+    "compress": {"frames": [0], "fps": 8},
+    "spring": {"frames": [1], "fps": 8}
+  },
+  "start": {"x": "left", "y": "bottom"},
+  "script": [
+    {"anim": "spring", "x": 8, "speed": 24, "arc": 12},
+    {"anim": "compress", "ms": 260},
+    {"anim": "spring", "x": 22, "speed": 22, "arc": 9},
+    {"anim": "compress", "ms": 140},
+    {"anim": "spring", "arc": 36, "ms": 850},
+    {"anim": "compress", "ms": 140},
+    {"anim": "spring", "x": 43, "speed": 25, "arc": 16},
+    {"anim": "compress", "ms": 140},
+    {"anim": "spring", "x": "right", "speed": 28, "arc": 12}
+  ]
+}

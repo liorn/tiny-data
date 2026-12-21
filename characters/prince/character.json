@@ -1,0 +1,14 @@
+{
+  "sheet": "sheet.png",
+  "frame": [25, 22],
+  "animations": {
+    "run": {"frames": [0, 1, 2, 3, 4, 5, 6, 7], "fps": 12},
+    "jump": {"frames": [8, 9, 10, 11, 12, 13], "fps": 8}
+  },
+  "start": {"x": "right", "y": "bottom"},
+  "script": [
+    {"anim": "run", "x": 35, "speed": 32},
+    {"anim": "jump", "x": 5, "speed": 40, "arc": 9},
+    {"anim": "run", "x": "left", "speed": 32}
+  ]
+}

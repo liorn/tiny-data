@@ -1,0 +1,39 @@
+{
+  "actors": [
+    {
+      "sheet": "guybrush.png",
+      "frame": [16, 24],
+      "animations": {
+        "walk": {"frames": [0, 1, 2, 3, 4, 5], "fps": 8},
+        "watch": {"frames": [0]},
+        "startle": {"frames": [6]},
+        "cower": {"frames": [7]},
+        "flee": {"frames": [0, 1, 2, 3, 4, 5], "fps": 15}
+      },
+      "start": {"x": "left", "y": "bottom"},
+      "script": [
+        {"anim": "walk", "x": 13, "speed": 20},
+        {"anim": "watch", "ms": 1300},
+        {"anim": "startle", "x": 9, "face": "right", "arc": 5, "speed": 12},
+        {"anim": "cower", "ms": 200},
+        {"anim": "flee", "x": "left", "speed": 39}
+      ]
+    },
+    {
+      "sheet": "lechuck.png",
+      "frame": [22, 28],
+      "animations": {
+        "loom": {"frames": [0]},
+        "walk": {"frames": [1, 2, 3, 4, 5, 6], "fps": 8},
+        "chase": {"frames": [1, 2, 3, 4, 5, 6], "fps": 12}
+      },
+      "start": {"x": "right", "y": "bottom"},
+      "script": [
+        {"anim": "loom", "ms": 1450},
+        {"anim": "walk", "x": 38, "speed": 20},
+        {"anim": "loom", "ms": 750},
+        {"anim": "chase", "x": "left", "speed": 34}
+      ]
+    }
+  ]
+}

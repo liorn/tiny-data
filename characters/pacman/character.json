@@ -1,0 +1,32 @@
+{
+  "actors": [
+    {
+      "sheet": "pacman.png",
+      "frame": [14, 12],
+      "animations": {
+        "chomp": {"frames": [0, 1, 2, 1], "fps": 14}
+      },
+      "start": {"x": "left", "y": "middle"},
+      "script": [
+        {"ms": 720},
+        {"anim": "chomp", "x": "right", "speed": 30},
+        {"ms": 350},
+        {"anim": "chomp", "x": "left", "speed": 34}
+      ]
+    },
+    {
+      "sheet": "ghost.png",
+      "frame": [14, 12],
+      "animations": {
+        "frightened": {"frames": [0, 1], "fps": 8},
+        "chase": {"frames": [2, 3], "fps": 10}
+      },
+      "start": {"x": "left", "y": "middle"},
+      "script": [
+        {"anim": "frightened", "x": "right", "speed": 30},
+        {"ms": 1710},
+        {"anim": "chase", "x": "left", "speed": 34}
+      ]
+    }
+  ]
+}
