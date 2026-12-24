@@ -1,0 +1,17 @@
+{
+  "sheet": "sheet.png",
+  "frame": [24, 28],
+  "animations": {
+    "strut": {"frames": [0, 1, 2, 3, 4, 5, 6, 7], "fps": 9},
+    "stand": {"frames": [8]},
+    "disco": {"frames": [9, 10, 11, 12, 13, 13, 12, 11, 10], "fps": 8}
+  },
+  "start": {"x": "left", "y": "bottom"},
+  "script": [
+    {"anim": "strut", "x": 20, "speed": 17},
+    {"anim": "stand", "ms": 600},
+    {"anim": "disco", "times": 3},
+    {"anim": "stand", "ms": 500},
+    {"anim": "strut", "x": "right", "speed": 17}
+  ]
+}

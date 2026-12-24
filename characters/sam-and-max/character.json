@@ -1,0 +1,42 @@
+{
+  "actors": [
+    {
+      "sheet": "sam.png",
+      "frame": [38, 31],
+      "animations": {
+        "walk": {"frames": [0, 1, 2, 3, 4, 5, 6], "fps": 8},
+        "wave": {"frames": [7, 8], "fps": 4}
+      },
+      "start": {"x": "left", "y": "bottom"},
+      "script": [
+        {"anim": "walk", "x": 25, "speed": 20},
+        {"anim": "wave", "times": 4},
+        {"anim": "walk", "x": "right", "speed": 20}
+      ]
+    },
+    {
+      "sheet": "max.png",
+      "frame": [22, 23],
+      "animations": {
+        "run": {"frames": [0, 1, 2, 3, 4, 5, 6, 7], "fps": 14},
+        "leap": {"frames": [2]},
+        "stand": {"frames": [0]}
+      },
+      "start": {"x": "left", "y": "bottom"},
+      "script": [
+        {"ms": 1700},
+        {"anim": "run", "x": 2, "speed": 26},
+        {"anim": "leap", "arc": 8, "ms": 420},
+        {"anim": "stand", "ms": 120},
+        {"anim": "leap", "arc": 8, "ms": 420},
+        {"anim": "stand", "ms": 120},
+        {"anim": "leap", "arc": 8, "ms": 420},
+        {"anim": "stand", "ms": 700},
+        {"anim": "leap", "x": 18, "arc": 8, "speed": 26},
+        {"anim": "run", "x": 28, "speed": 24},
+        {"anim": "leap", "x": 44, "arc": 8, "speed": 26},
+        {"anim": "run", "x": "right", "speed": 24}
+      ]
+    }
+  ]
+}

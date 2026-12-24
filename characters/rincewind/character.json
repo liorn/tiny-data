@@ -1,0 +1,39 @@
+{
+  "actors": [
+    {
+      "sheet": "rincewind.png",
+      "frame": [18, 30],
+      "animations": {
+        "walk": {"frames": [0, 1, 2, 3, 4, 5], "fps": 8},
+        "stand": {"frames": [6]},
+        "shrug": {"frames": [7, 8], "fps": 5},
+        "flee": {"frames": [0, 1, 2, 3, 4, 5], "fps": 18}
+      },
+      "start": {"x": "left", "y": "bottom"},
+      "script": [
+        {"anim": "walk", "x": 34, "speed": 17},
+        {"anim": "stand", "ms": 500},
+        {"anim": "shrug", "times": 3},
+        {"anim": "stand", "ms": 500},
+        {"anim": "flee", "x": "right", "speed": 40}
+      ]
+    },
+    {
+      "sheet": "luggage.png",
+      "frame": [26, 16],
+      "animations": {
+        "stand": {"frames": [1]},
+        "scuttle": {"frames": [0, 1, 2, 3, 4, 5], "fps": 16}
+      },
+      "start": {"x": "left", "y": "bottom"},
+      "script": [
+        {"ms": 3700},
+        {"anim": "scuttle", "x": 3, "speed": 26},
+        {"anim": "stand", "ms": 350},
+        {"anim": "scuttle", "x": 24, "speed": 34},
+        {"anim": "scuttle", "x": 38, "arc": 6, "speed": 34},
+        {"anim": "scuttle", "x": "right", "speed": 34}
+      ]
+    }
+  ]
+}
